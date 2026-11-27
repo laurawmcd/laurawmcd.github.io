@@ -38,12 +38,12 @@ I help people understand and solve problems together, drawing on more than fifte
 </details>
 
 <details>
-<summary><span class="job">Senior Director, DIAL, UN Foundation</span><span class="dates">March 2018 – September 2021</span></summary>
+<summary><span class="job">Senior Director, DIAL, UN Foundation</span><span class="dates">March 2019 – September 2021</span></summary>
 <p>I lead a close-knit and high-performing team delivering DIAL's community, communications and policy work, and stewarding the Principles for Digital Development. I helped shape DIAL’s policy influencing and engagement with global institutions and discussions; develop key positions; direct research; manage a healthy budget and support my team to be happy and productive in a disrupted world.</p>
 </details>
 
 <details>
-<summary><span class="job">Director of Innovation, GAHI</span><span class="dates">June 2018 – March 2021</span></summary>
+<summary><span class="job">Director of Innovation, GAHI</span><span class="dates">June 2018 – March 2019</span></summary>
 <p>Staff specialist on technology and digital. At GAHI, I lead our strategy and portfolio of work on Responsible Innovation and Data Ethics. I also lead our approach to technology overall, overseeing a useful study on the evidence base for the use of Distributed Ledger Technologies, like Blockchain, in humanitarian aid. I acted as our representative in Washington, DC and lead an internal strategy process to develop our second two-year strategy.</p>
 </details>
 
